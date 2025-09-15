@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "colombian-institutional-data": {
+      "command": "bash",
+      "args": ["./start_server.sh"],
+    }
+  }
+}
